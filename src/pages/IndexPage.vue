@@ -128,7 +128,7 @@
             <q-btn
               flat
               color="accent"
-              icon="code-tags"
+              icon="code"
               label="GitHub"
               :href="project.github"
               target="_blank"
@@ -236,22 +236,45 @@ function scrollTo(id) {
   overflow-x: hidden;
 }
 
-/* === HEADER === */
+/* === HEADER (mejorado) === */
 .navbar {
-  background: rgba(10, 10, 25, 0.95);
-  backdrop-filter: blur(8px);
+  background: linear-gradient(180deg, rgba(10, 10, 25, 0.95) 0%, rgba(20, 20, 45, 0.85) 100%);
+  backdrop-filter: blur(10px);
   border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-  box-shadow: 0 0 15px rgba(198, 162, 255, 0.2);
+  box-shadow: 0 4px 20px rgba(198, 162, 255, 0.3);
+  padding: 15px 70px;
+  height: 80px;
+  display: flex;
+  align-items: center;
 }
+
+.logo {
+  font-weight: 800;
+  font-size: 1.4rem;
+  letter-spacing: 0.5px;
+}
+
 .text-accent {
-  color: #c6a2ff;
+  color: #c58aff;
 }
+
+.q-toolbar {
+  min-height: 60px;
+}
+
 .q-btn {
   color: white;
   font-weight: 600;
+  font-size: 0.95rem;
+  margin: 0 15px;
+  transition:
+    color 0.3s,
+    transform 0.2s;
 }
+
 .q-btn:hover {
-  color: #c6a2ff;
+  color: #c58aff;
+  transform: translateY(-2px);
 }
 
 /* === HERO === */
